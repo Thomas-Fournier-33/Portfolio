@@ -1,80 +1,80 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thomas Fournier — About Me</title>
+    <title>Thomas Fournier — About</title>
+    <meta name="description" content="About Thomas Fournier, mechanical engineering student at ISAE-Supméca.">
+    <meta name="theme-color" content="#000000">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Thomas Fournier — About">
+    <meta property="og:description" content="About Thomas Fournier, mechanical engineering student at ISAE-Supméca.">
+    <meta property="og:image" content="image/Fond2.webp">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
+    <link rel="icon" href="image/logo.png">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js')</script>
+    <noscript>
+        <style>
+            .curtain {
+                display: none
+            }
+
+            .js .rv {
+                opacity: 1
+            }
+        </style>
+    </noscript>
     <script src="script.js" defer></script>
-    <script src="loader.js" defer></script>
 </head>
 
-<body class="aboutme-page">
-
-    <div id="page-loader">
-        <div class="spinner"></div>
-    </div>
-
-
-    <header class="navbar">
-        <div class="nav-brand">
-            <img src="image/logo.png" alt="Logo" class="nav-logo">
-            <div class="nav-name">FOURNIER Thomas</div>
-        </div>
-        <nav class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="aboutme.html" class="active">About</a>
-            <a href="resume.html">Resume</a>
-            <a href="projects.html">Projects</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-    </header>
-
-    <section class="aboutme-section">
-        <div class="aboutme-container">
-
-            <img src="image/Fond_Fullsize_blur.png" alt="" class="aboutme-background-image">
-            <img src="image/Photo_profil.jpg" alt="Thomas Fournier" class="aboutme-image">
-        </div>
-        <div class="aboutme-content">
-            <h1 class="aboutme-title">Student in Mechanical Engineering</h1>
-            <p class="aboutme-description">I'm a student at ISAE-Supmeca for this fifth year of engineering school.
-            </p>
-            <div class="aboutme-info">
-                <div class="info-item">
-                    <span class="info-label">Age :</span>
-                    <span class="info-value">20</span>
-                </div>
-                <div class="info-item">
-                    <span class="info-label">Degree :</span>
-                    <span class="info-value">Preparing a Master of Science</span>
-                </div>
-                <div class="info-item">
-                    <span class="info-label">Email :</span>
-                    <span class="info-value">thomas.fournier@isae-supmeca.fr</span>
-                </div>
-                <div class="info-item">
-                    <span class="info-label">City :</span>
-                    <span class="info-value">Paris, France</span>
+<body data-page="about">
+    <div class="curtain on"></div>
+    <main id="main">
+        <section class="top">
+            <h1>Student in Mechanical Engineering</h1>
+            <p class="lede">I'm a student at <span class="nw">ISAE-Supméca</span> for this fifth year of engineering
+                school.</p>
+        </section>
+        <section class="sec">
+            <div class="wrap about">
+                <div class="portrait rv"><img class="ph" src="image/Photo_profil.jpg" alt="Thomas Fournier"></div>
+                <div>
+                    <p class="big rv">I am passionate about automotive engineering.</p>
+                    <p class="rv">As a Master's student in Mechanical Engineering at <span
+                            class="nw">ISAE-Supméca</span>, I have built a strong foundation in mechanical design,
+                        computational fluid dynamics (CFD), NVH, and structural mechanics.</p>
+                    <div class="tags rv"><span class="tag">Mechanical design</span><span class="tag">CFD</span><span
+                            class="tag">NVH</span><span class="tag">Structural mechanics</span></div>
+                    <dl class="info rv">
+                        <div>
+                            <dt>Age</dt>
+                            <dd>20</dd>
+                        </div>
+                        <div>
+                            <dt>Degree</dt>
+                            <dd>Preparing a Master of Science</dd>
+                        </div>
+                        <div>
+                            <dt>Email</dt>
+                            <dd><a href="mailto:thomas.fournier@isae-supmeca.fr">thomas.fournier@isae-supmeca.fr</a>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt>City</dt>
+                            <dd>Paris, France</dd>
+                        </div>
+                    </dl>
+                    <p class="rv"><a class="btn" href="resume.html">See my resume</a> &nbsp; <a class="btn ghost"
+                            href="projects.html">See my projects</a></p>
                 </div>
             </div>
-            </p>
-            <p class="aboutme-description">I am passionate about automotive engineering. As a Master's student in
-                Mechanical Engineering at ISAE-Supméca, I have built
-                a strong foundation in mechanical design, aerodynamics, computational fluid dynamics (CFD), materials
-                engineering, and general mechanics.
-            </p>
-        </div>
-        </div>
-    </section>
-
-
+        </section>
+    </main>
 </body>
 
 </html>

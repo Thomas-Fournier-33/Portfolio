@@ -1,91 +1,45 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thomas Fournier — Research Internship at UPV</title>
+    <title>Thomas Fournier — Test Bench for Bolted Joints</title>
+    <meta name="description" content="Project: Test Bench for Bolted Joints.">
+    <meta name="theme-color" content="#000000">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Thomas Fournier — Test Bench for Bolted Joints">
+    <meta property="og:description" content="Project: Test Bench for Bolted Joints.">
+    <meta property="og:image" content="image/Fond2.webp">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
+    <link rel="icon" href="image/logo.png">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js')</script>
+    <noscript>
+        <style>
+            .curtain {
+                display: none
+            }
+
+            .js .rv {
+                opacity: 1
+            }
+        </style>
+    </noscript>
     <script src="script.js" defer></script>
-    <script src="loader.js" defer></script>
 </head>
 
-<body class="project-detail-page">
-
-    <div id="page-loader">
-        <div class="spinner"></div>
-    </div>
-
-    <header class="navbar">
-        <div class="nav-brand">
-            <img src="image/logo.png" alt="Logo" class="nav-logo">
-            <div class="nav-name">FOURNIER Thomas</div>
-        </div>
-        <nav class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="aboutme.html">About</a>
-            <a href="resume.html">Resume</a>
-            <a href="projects.html" class="active">Projects</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-    </header>
-
-    <main class="project-detail-section">
-
-        <a href="projects.html" class="back-link">&larr; Back to Projects</a>
-
-        <header class="project-detail-header">
-            <h1>Test Bench for Bolted Joints</h1>
-        </header>
-
-
-
-        <div class="project-carousel">
-            <div class="carousel-track">
-                <img src="image/PRBE_1.png" alt="Projet PRIM - 1" class="carousel-image">
-            </div>
-            <button class="carousel-arrow carousel-prev" aria-label="Previous image">&#8249;</button>
-            <button class="carousel-arrow carousel-next" aria-label="Next image">&#8250;</button>
-            <div class="carousel-dots"></div>
-        </div>
-
-        <section class="project-detail-content">
-            <h2>Context</h2>
-            <p>
-                Engineering design office project (PRBE), carried out in a team of three, aiming to imagine, design,
-                calculate, and size a test bench for bolted assemblies subjected to transverse loads. The work included
-                a state-of-the-art review of existing solutions, the development of several design concepts, CAD
-                modeling and finite element simulation, and ended with a written report and an oral defense.
-
-            </p>
-
-            <h2>Skills Acquired</h2>
-            <p>
-                · Design methodology (state of the art, concept generation, solution selection) <br>
-                · Mechanical sizing and engineering calculations <br>
-                · Bolted joint behavior under transverse loading <br>
-                · 3D CAD modeling and finite element simulation <br>
-                · Technical writing and oral presentation (report and defense) <br>
-                · Teamwork and project management within a 3-person team <br>
-
-
-            </p>
-
-            <h2>Software Used</h2>
-            <p>
-                · 3DEXPERIENCE (CAD design and finite element simulation) <br>
-                · Office package (sizing calculations, written report, oral presentation) <br>
-            </p>
-
-        </section>
-
+<body data-page="project" data-project="prbe">
+    <div class="curtain on"></div>
+    <main id="main">
+        <noscript>
+            <p style="padding:8rem 2rem">Please enable JavaScript to view this project, or go back to <a
+                    href="projects.html">Projects</a>.</p>
+        </noscript>
     </main>
-
 </body>
 
 </html>

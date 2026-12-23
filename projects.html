@@ -1,85 +1,53 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Thomas Fournier — Projects</title>
+    <meta name="description" content="Academic and research projects in CFD, FEA, mechanical design and dynamics.">
+    <meta name="theme-color" content="#000000">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Thomas Fournier — Projects">
+    <meta property="og:description"
+        content="Academic and research projects in CFD, FEA, mechanical design and dynamics.">
+    <meta property="og:image" content="image/Fond2.webp">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
+    <link rel="icon" href="image/logo.png">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js')</script>
+    <noscript>
+        <style>
+            .curtain {
+                display: none
+            }
+
+            .js .rv {
+                opacity: 1
+            }
+        </style>
+    </noscript>
     <script src="script.js" defer></script>
-    <script src="loader.js" defer></script>
 </head>
 
-<body class="projects-page">
-
-
-    <div id="page-loader">
-        <div class="spinner"></div>
-    </div>
-
-    <header class="navbar">
-        <div class="nav-brand">
-            <img src="image/logo.png" alt="Logo" class="nav-logo">
-            <div class="nav-name">FOURNIER Thomas</div>
-        </div>
-        <nav class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="aboutme.html">About</a>
-            <a href="resume.html">Resume</a>
-            <a href="projects.html" class="active">Projects</a>
-            <a href="contact.html">Contact</a>
-
-        </nav>
-    </header>
-
-    <main class="projects-section">
-        <div class="projects-bento">
-            <a href="project-stg2.html" class="project-card cell-a">
-                <img src="image/STG2_1.png" alt="Projet STG2" class="project-image">
-                <span>Research Internship at Universitat Politècnica de València</span>
-            </a>
-            <a href="project-prim.html" class="project-card cell-b">
-                <img src="image/PRIM_1.jpg" alt="Projet PRIM" class="project-image">
-                <span>Design of a wind turbine</span>
-            </a>
-            <a href="project-mnmf.html" class="project-card cell-c">
-                <img src="image/MNMF_1.png" alt="Projet MNMF" class="project-image">
-                <span>Computational Fluid Dynamics (CFD) of Arterial Blood Flow</span>
-            </a>
-            <a href="project-tipe.html" class="project-card cell-d">
-                <img src="image/TIPE_1.jpg" alt="Projet TIPE" class="project-image">
-                <span>Aerodynamic Analysis of a F1 Rear Wing</span>
-            </a>
-            <a href="project-cao1.html" class="project-card cell-e">
-                <img src="image/CAO1_1.png" alt="Projet CAO1" class="project-image">
-                <span>Design of a suspension system</span>
-            </a>
-            <a href="project-plas.html" class="project-card cell-f">
-                <img src="image/PLAS_1.png" alt="Projet PLAS" class="project-image">
-                <span>Plasticity Analysis of an Automotive Chassis Rail</span>
-            </a>
-            <a href="project-prbe.html" class="project-card cell-g">
-                <img src="image/PRBE_1.png" alt="Projet PRBE" class="project-image">
-                <span>Test Bench for Bolted Joints</span>
-            </a>
-            <a href="project-cnls.html" class="project-card cell-h">
-                <img src="image/CNLS_1.png" alt="Projet CNLS" class="project-image">
-                <span>Structural Analysys and Design of a Rover</span>
-            </a>
-            <a href="project-dymu.html" class="project-card cell-i">
-                <img src="image/DYMU_1.png" alt="Projet DYMU" class="project-image">
-                <span>Design and Simulation of a Bullet Monoski</span>
-            </a>
-
-        </div>
+<body data-page="projects">
+    <div class="curtain on"></div>
+    <main id="main">
+        <section class="top">
+            <h1>Projects</h1>
+            <p class="lede">Research, simulation and design work, filtered by field.</p>
+        </section>
+        <section class="sec">
+            <div class="wrap">
+                <div class="chips" id="filters" role="group" aria-label="Filter projects"></div>
+                <p class="muted" id="count" style="margin:-1rem 0 1.5rem">11 projects</p>
+                <div class="grid" id="grid"></div>
+            </div>
+        </section>
     </main>
-
-
 </body>
 
 </html>

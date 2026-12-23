@@ -1,59 +1,53 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thomas Fournier — Contacs</title>
+    <title>Thomas Fournier — Contact</title>
+    <meta name="description" content="Contact Thomas Fournier by email or LinkedIn.">
+    <meta name="theme-color" content="#000000">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Thomas Fournier — Contact">
+    <meta property="og:description" content="Contact Thomas Fournier by email or LinkedIn.">
+    <meta property="og:image" content="image/Fond2.webp">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
+    <link rel="icon" href="image/logo.png">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js')</script>
+    <noscript>
+        <style>
+            .curtain {
+                display: none
+            }
+
+            .js .rv {
+                opacity: 1
+            }
+        </style>
+    </noscript>
     <script src="script.js" defer></script>
-    <script src="loader.js" defer></script>
 </head>
 
-<body class="contact-page">
-
-    <div id="page-loader">
-        <div class="spinner"></div>
-    </div>
-
-    <header class="navbar">
-        <div class="nav-brand">
-            <img src="image/logo.png" alt="Logo" class="nav-logo">
-            <div class="nav-name">FOURNIER Thomas</div>
-        </div>
-        <nav class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="aboutme.html">About</a>
-            <a href="resume.html">Resume</a>
-            <a href="projects.html">Projects</a>
-            <a href="contact.html" class="active">Contact</a>
-        </nav>
-    </header>
-
-    <section class="contact-section">
-        <div class="contact-container">
-
-            <img src="image/Fond_Fullsize_blur.png" alt="" class="contact-background-image">
-
-        </div>
-        <div class="contact-content">
-            <h1 class="contact-title">Get in Touch ?</h1>
-
-        </div>
-
-        <div class="contact-actions"> <a class="email" href="mailto:thomas.fournier@isae-supmeca.fr">Email</a>
-            <div class="contact-actions"> <a class="linkedin-link-contact"
-                    href="https://www.linkedin.com/in/thomas-fournier-28489a2b6/" target="_blank">LinkedIn</a>
+<body data-page="contact">
+    <div class="curtain on"></div>
+    <main id="main">
+        <section class="top">
+            <h1>Get in touch?</h1>
+        </section>
+        <section class="sec cta">
+            <div class="wrap">
+                <a class="big rv" href="mailto:thomas.fournier@isae-supmeca.fr">thomas.fournier@isae-supmeca.fr</a>
+                <p class="rv" style="margin-top:2.5rem;display:flex;gap:1rem;flex-wrap:wrap"><button class="btn"
+                        data-copy>Copy email address</button><a class="btn ghost"
+                        href="https://www.linkedin.com/in/thomas-fournier-28489a2b6/" target="_blank"
+                        rel="noopener">LinkedIn</a></p>
             </div>
-        </div>
-    </section>
-
-
+        </section>
+    </main>
 </body>
 
 </html>
