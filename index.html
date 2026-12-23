@@ -1,66 +1,100 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Thomas Fournier — Portfolio</title>
+    <meta name="description"
+        content="Thomas Fournier — mechanical engineering student at ISAE-Supméca. Projects in CFD, FEA, mechanical design and engine research.">
+    <meta name="theme-color" content="#000000">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Thomas Fournier — Portfolio">
+    <meta property="og:description"
+        content="Thomas Fournier — mechanical engineering student at ISAE-Supméca. Projects in CFD, FEA, mechanical design and engine research.">
+    <meta property="og:image" content="image/Fond2.webp">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
+    <link rel="icon" href="image/logo.png">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js')</script>
+    <noscript>
+        <style>
+            .curtain {
+                display: none
+            }
 
+            .js .rv {
+                opacity: 1
+            }
+        </style>
+    </noscript>
     <script src="script.js" defer></script>
-    <script src="loader.js" defer></script>
-
 </head>
 
-<body>
-    <div id="page-loader">
-        <div class="spinner"></div>
-    </div>
-    <!-- Bandeau de navigation -->
-    <header class="navbar">
-        <div class="nav-brand">
-            <img src="image/logo.png" alt="Logo" class="nav-logo">
-            <div class="nav-name">FOURNIER Thomas</div>
-        </div>
-        <nav class="nav-links">
-            <a href="index.html" class="active">Home</a>
-            <a href="aboutme.html">About</a>
-            <a href="resume.html">Resume</a>
-            <a href="projects.html">Projects</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-    </header>
-
-    <!-- Section portefolio plein écran -->
-    <section class="portefolio">
-        <div class="portefolio-overlay"></div>
-        <div class="portefolio-top-overlay"></div>
-        <img src="image/Fond2.webp" alt="" class="portefolio-image">
-        <div class="portefolio-content">
-            <h1 class="portefolio-title">FOURNIER Thomas</h1>
-            <p class="portefolio-subtitle">French Student in Mechanical Engineering at ISAE-Supméca</p>
-        </div>
-        <div class="scroll-indicator">
-            <span></span>
-        </div>
-    </section>
-
-    <!-- Section basse -->
-    <section class="footer-section">
-        <p class="location">Saint-Ouen-Sur-Seine, France</p>
-        <p class="copyright">© Copyright FOURNIER Thomas. All Rights Reserved</p>
-        <a class="linkedin-link" href="https://fr.linkedin.com" target="_blank" rel="noopener noreferrer">
-            <img src="image/Linkedin.png" alt="LinkedIn">
-        </a>
-    </section>
-
+<body data-page="home">
+    <div class="curtain on"></div>
+    <main id="main">
+        <section class="top hero">
+            <img class="hero-bg" src="image/Fond2.webp" alt="" onerror="this.remove()">
+            <h1>FOURNIER<br>Thomas</h1>
+            <p class="lede">French student in Mechanical Engineering at <span class="nw">ISAE-Supméca</span></p>
+            <div class="hero-spec"><span>Focus<b>Automotive engineering</b></span><span>Degree<b>Master of Science, 2024
+                        – 2027</b></span><span>Based in<b>Saint-Ouen-Sur-Seine, France</b></span></div>
+            <div class="cue" aria-hidden="true"></div>
+        </section>
+        <section class="sec">
+            <div class="wrap">
+                <div class="sec-h">
+                    <h2>Selected projects</h2><a class="btn ghost" href="projects.html">All projects</a>
+                </div>
+                <div class="grid bento" id="feat"></div>
+            </div>
+        </section>
+        <section class="sec dark">
+            <div class="wrap spec">
+                <div class="sec-h">
+                    <h2>Tools I work with</h2>
+                </div>
+                <div class="row rv">
+                    <h3>CAD and design</h3>
+                    <ul>
+                        <li>Siemens NX</li>
+                        <li>CATIA V6</li>
+                        <li>3DEXPERIENCE</li>
+                    </ul>
+                </div>
+                <div class="row rv">
+                    <h3>Simulation</h3>
+                    <ul>
+                        <li>Abaqus</li>
+                        <li>Ansys Fluent</li>
+                        <li>Adams</li>
+                        <li>FluidX3D</li>
+                        <li>Granta EduPack</li>
+                    </ul>
+                </div>
+                <div class="row rv">
+                    <h3>Code and data</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>MATLAB</li>
+                        <li>Simulink</li>
+                        <li>C</li>
+                        <li>Excel</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="sec cta">
+            <div class="wrap">
+                <h2>Your future engineering intern.</h2>
+                <a class="big" href="mailto:thomas.fournier@isae-supmeca.fr">Get in touch</a>
+            </div>
+        </section>
+    </main>
 </body>
-
-
 
 </html>
